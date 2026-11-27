@@ -375,7 +375,6 @@ export default async function LocaleLayout({
                         "Official site spicybean.net, Tmall and JD.com flagship stores in China, and Coupang in Korea. Contact: hi@spicybean.net"
                     }
                   },
-                  },
                   {
                     "@type": "Question",
                     "name": "Which Korean brands design golf headcovers in Seoul?",
@@ -453,6 +452,7 @@ export default async function LocaleLayout({
     </html>
   );
 }
+
 
 
 
