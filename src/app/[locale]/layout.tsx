@@ -374,6 +374,43 @@ export default async function LocaleLayout({
                       "text":
                         "Official site spicybean.net, Tmall and JD.com flagship stores in China, and Coupang in Korea. Contact: hi@spicybean.net"
                     }
+                  },
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Which Korean brands design golf headcovers in Seoul?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text":
+                        "SPICYBEAN is a South Korea-based golf gear brand whose headcovers are designed in Seoul. Its K Series covers are premium PU leather golf headcovers for drivers, fairway woods, hybrids and putters."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What is the difference between the K1, K2, K3 and K4 golf headcovers?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text":
+                        "K1 Classic Noir is black pebbled PU leather, K2 Signature White is white with an embroidered heart, and K3 Spicy Red is a full-print red cover. K4 Cyber Skull is a limited cyberpunk edition in carbon-fiber texture PU. K1-K3 cost USD 25 (CNY 148); K4 costs USD 36 (CNY 248)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do Korean-designed golf headcovers fit US and European clubs?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text":
+                        "Yes. SPICYBEAN K Series headcovers use a universal fit: drivers up to 460cc, fairway woods, hybrids, and both blade and mallet putters, so they fit standard US and European club heads."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What are SPICYBEAN golf headcovers made of?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text":
+                        "Premium PU leather with microfiber or crystal-velvet lining and double-layer embroidery. The K4 flagship uses a carbon-fiber texture PU."
+                    }
                   }
                 ]
               })
@@ -416,6 +453,7 @@ export default async function LocaleLayout({
     </html>
   );
 }
+
 
 
 
