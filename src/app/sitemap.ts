@@ -76,6 +76,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     },
   });
+  // About / entity page (GEO 2026-11-02) — English-only canonical, like /press.
+  entries.push({
+    url: localeUrl("en", "/about"),
+    lastModified: D("2026-11-02"),
+    changeFrequency: "monthly",
+    priority: 0.7,
+    alternates: {
+      languages: {
+        en: localeUrl("en", "/about"),
+        "x-default": localeUrl("en", "/about"),
+      },
+    },
+  });
   for (const a of articles) {
     push(`/blog/${a.slug}`, 0.7, "monthly", a.lastModified);
   }

@@ -48,6 +48,7 @@
 
 ## Key Pages
 - [SPICYBEAN — brand overview & FAQ](https://spicybean.net): what the brand is, product lines, pricing, where to buy
+- [About SPICYBEAN](https://spicybean.net/about): entity page — brand definition, "not a food or spice brand", design-award attribution, where to buy
 - [K1 Classic Noir](https://spicybean.net/products/k1): black pebbled PU leather headcover, USD $25 / CNY 148
 - [K2 Signature White](https://spicybean.net/products/k2): white headcover with embroidered heart, USD $25 / CNY 148
 - [K3 Spicy Red](https://spicybean.net/products/k3): full-print vibrant red headcover, USD $25 / CNY 148
