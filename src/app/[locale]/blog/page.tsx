@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import BlogList from "@/components/blog/BlogList";
+import { localeUrl, languageAlternates } from "@/i18n/urls";
 
 const blogPosts = {
   "zh-TW": [
@@ -333,6 +334,10 @@ export async function generateMetadata({
   return {
     title: title[locale] || title.en,
     description: desc[locale] || desc.en,
+    alternates: {
+      canonical: localeUrl(locale, "/blog"),
+      languages: languageAlternates("/blog"),
+    },
     openGraph: {
       title: title[locale] || title.en,
       description: desc[locale] || desc.en,
