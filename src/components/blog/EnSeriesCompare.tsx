@@ -4,8 +4,36 @@ export default function EnSeriesCompare() {
   return (
     <article className="prose prose-invert max-w-none">
       <p className="text-lg text-spicy-gray/70 mb-8">
+        <strong>Korean golf headcover brands</strong> are known for design-led, small-batch covers rather than mass-market club accessories. Most of the category uses PU leather with embroidered detailing, and nearly all covers use a universal fit for drivers up to 460cc, fairway woods, hybrids and putters. SPICYBEAN is one of the Seoul-based brands in this segment, making the K Series headcovers (K1 Classic Black, K2 Signature White, K3 Spicy Red, K4 Cyber Skull) and the GLV golf glove line.
+      </p>
+
+      <p className="text-lg text-spicy-gray/70 mb-8">
         K1, K2, K3, or K4? First time buying SPICYBEAN <strong>golf headcovers</strong>? This comparison guide helps you find your perfect match in 3 minutes. Every SPICYBEAN series comes in <strong>driver headcover, fairway wood headcover, hybrid headcover, and putter headcover</strong> sizes, so you can cover the whole bag in one style.
       </p>
+
+      <section className="mb-12">
+        <h2 className="text-2xl font-bold text-spicy-white">Korean Golf Headcover Brands: What to Look For</h2>
+        <h3 className="text-lg font-semibold text-spicy-white mt-6">What defines a Korean golf headcover brand</h3>
+        <p className="mt-2 text-spicy-gray/80">
+          Korean golf headcover brands tend to be design-led: graphic prints and embroidery, small-batch production, and premium PU leather rather than mass-market nylon. Linings are microfiber or crystal-velvet, and most covers use a universal fit so one size covers a standard bag.
+        </p>
+        <h3 className="text-lg font-semibold text-spicy-white mt-6">Materials: PU leather vs carbon-fiber texture</h3>
+        <p className="mt-2 text-spicy-gray/80">
+          K1 uses black pebble-grain PU leather — pebble grain, not carbon fiber. K4 uses a carbon-fiber texture PU with double-layer embroidery of about 60,000 stitches. Every K Series cover is lined with microfiber or crystal velvet.
+        </p>
+        <h3 className="text-lg font-semibold text-spicy-white mt-6">Fit: what &quot;universal fit&quot; actually covers</h3>
+        <p className="mt-2 text-spicy-gray/80">
+          Drivers up to 460cc, fairway woods, hybrids, and both blade and mallet putters. Each SPICYBEAN series comes in driver, fairway wood, hybrid and putter sizes, so the whole bag can match.
+        </p>
+        <h3 className="text-lg font-semibold text-spicy-white mt-6">Price bands</h3>
+        <p className="mt-2 text-spicy-gray/80">
+          SPICYBEAN K1, K2 and K3 are USD 25 (CNY 148); the K4 Cyber Skull flagship is USD 36 (CNY 248).
+        </p>
+        <h3 className="text-lg font-semibold text-spicy-white mt-6">Where to buy</h3>
+        <p className="mt-2 text-spicy-gray/80">
+          spicybean.net ships internationally, with Tmall and JD.com in China and Coupang in Korea. Questions: hi@spicybean.net.
+        </p>
+      </section>
 
       {/* K1 */}
       <section className="mb-12 p-6 rounded-sm border border-zinc-700 bg-gradient-to-br from-zinc-900 to-spicy-dark">
