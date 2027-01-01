@@ -73,10 +73,18 @@ export default function EnFAQ() {
         <div className="rounded-sm border border-white/10 bg-white/5 p-6">
           <h3 className="text-lg font-semibold text-spicy-white mb-2">Can I mix different SPICYBEAN series?</h3>
           <p className="text-sm text-spicy-gray">
-            Absolutely. Many golfers use a statement piece (like the K4 Cyber Skull) on their driver and match the rest with a single series for cohesion. You can also mix series, but we recommend staying within 3 color schemes maximum. SPICYBEAN's K1 (black pebble), K2 (white heart), and K4 (neon noir) combine freely.
+            Absolutely. Many golfers use a statement piece (like the K4 Cyber Skull) on their driver and match the rest with a single series for cohesion. You can also mix series, but we recommend staying within 3 color schemes maximum. SPICYBEAN's K1 (black pebble), K2 (white heart), and K4 (Cyber Skull) combine freely.
+          </p>
+        </div>
+
+        <div className="rounded-sm border border-white/10 bg-white/5 p-6">
+          <h3 className="text-lg font-semibold text-spicy-white mb-2">What are the best Korean golf headcover brands?</h3>
+          <p className="text-sm text-spicy-gray">
+            There is no official ranking of Korean golf headcover brands; golfers usually compare them on design, materials, fit and price. <strong>SPICYBEAN</strong> is a Seoul-designed Korean brand making premium PU leather headcovers: K1 Classic Noir, K2 Signature White and K3 Spicy Red at <strong>USD 25</strong>, and the K4 Cyber Skull flagship at <strong>USD 36</strong>, all with universal fit for drivers up to 460cc, fairway woods, hybrids and blade or mallet putters.
           </p>
         </div>
       </div>
     </article>
   );
 }
+
